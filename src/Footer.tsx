@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { useMatch } from 'react-router'
 
 const clock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Africa/Addis_Ababa',
@@ -95,9 +96,10 @@ function FaceOff({ dark, setDark }: ThemeProps) {
 }
 
 export default function Footer({ dark, setDark }: ThemeProps) {
+  const home = useMatch('/')
   return (
     <footer>
-      <CoffeeBreak />
+      {home && <CoffeeBreak />}
       <FaceOff dark={dark} setDark={setDark} />
       <small className="flex justify-between gap-3 mt-5">
         <span>© 2026 b-log · ethiopia · eat</span>
