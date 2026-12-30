@@ -119,7 +119,7 @@ nav button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 70% 30%;
+  object-position: center 38%;
 }
 .banner:before {
   content: '';
