@@ -117,8 +117,8 @@ function Profile() {
             𝕏
           </a>
           <a href="https://linkedin.com/in/belemagirma">in linkedin</a>
-          <a href="/resume.pdf">▤ résumé</a>
-          <a href="#contact">◌ ask me anything</a>
+          <a href="/resume.pdf">▤ resume</a>
+          <a href="#contact">◌ contact me</a>
         </div>
       </div>
     </>
