@@ -96,13 +96,13 @@ function Profile() {
           <div className="portrait">
             <img src="/thorfinn.jpg" alt="Thorfinn from Vinland Saga" />
           </div>
-          <div>
+          <div className="shrink-0">
             <h1>b-log</h1>
             <small>backend engineer</small>
           </div>
-          <div aria-hidden className="stickers hidden sm:flex gap-1 ml-auto">
-            {['TS', 'Go', 'PostgreSQL'].map((x) => (
-              <span key={x}>{x}</span>
+          <div className="stickers flex flex-wrap gap-1 sm:ml-auto">
+            {['TS', 'Go', 'PostgreSQL', 'Echo', 'Node.js', 'Redis'].map((tech) => (
+              <span key={tech}>{tech}</span>
             ))}
           </div>
         </div>
@@ -265,11 +265,16 @@ function Home() {
       </section>
       <section>
         <h2>skills</h2>
-        <div className="pills">
-          {skills.map((s) => (
-            <span key={s}>{s}</span>
+        <dl className="grid gap-4">
+          {Object.entries(skills).map(([group, tools]) => (
+            <div key={group} className="grid gap-2 sm:grid-cols-[7rem_1fr]">
+              <dt className="muted text-sm sm:pt-1">{group}</dt>
+              <dd className="pills">
+                {tools.map((tool) => <span key={tool}>{tool}</span>)}
+              </dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </section>
       <section>
         <h2>currently building</h2>

@@ -155,6 +155,9 @@ nav button {
 .stickers {
   margin-bottom: 12px;
 }
+.stickers span {
+  white-space: nowrap;
+}
 .stickers span,
 .desk div button {
   border: 1px solid var(--rule);
@@ -433,6 +436,12 @@ footer p {
 .shelf div:nth-child(2) {
   height: 138px;
 }
+@media (min-width: 640px) and (max-width: 719px) {
+  .stickers span {
+    font-size: 11px;
+    padding-inline: 4px;
+  }
+}
 @media (max-width: 639px) {
   :root {
     --pad: 18px;
@@ -450,6 +459,15 @@ footer p {
   .identity {
     gap: 14px;
     margin-top: -43px;
+    flex-wrap: wrap;
+  }
+  .stickers {
+    width: 100%;
+    margin: 6px 0 0;
+  }
+  .stickers span {
+    font-size: 11px;
+    padding: 3px 5px;
   }
   .portrait {
     width: 106px;

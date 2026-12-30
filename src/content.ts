@@ -122,22 +122,12 @@ export const otherProjects = [
   ['Tiny Cache', 'A cache with per-key expiry and basic metrics', 'sample'],
 ] as const
 
-export const skills = [
-  'TypeScript',
-  'Go',
-  'PostgreSQL',
-  'Node.js',
-  'NestJS',
-  'Express.js',
-  'Prisma',
-  'REST APIs',
-  'Git',
-  'Postman',
-  'React',
-  'Next.js',
-  'React Native',
-  'Tailwind CSS',
-] as const
+export const skills = {
+  'Go': ['Go', 'Echo', 'pgx', 'Tern', 'Asynq', 'Koanf', 'zerolog'],
+  'TypeScript': ['TypeScript', 'Node.js', 'NestJS', 'Express.js', 'Prisma'],
+  'Data & tools': ['PostgreSQL', 'Redis', 'REST APIs', 'Git', 'Postman'],
+  'Web & mobile': ['React', 'Next.js', 'React Native', 'Tailwind CSS'],
+} as const
 
 export const calendar = {
   title: '311 contributions in 2026',
