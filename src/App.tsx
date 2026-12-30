@@ -50,8 +50,8 @@ function Header({ dark, setDark }: ThemeProps) {
   }, [sound])
   return (
     <nav className="flex items-center">
-      <Link to="/" aria-label="Home" className="logo mr-auto">
-        c.
+      <Link to="/" aria-label="b-log home" className="logo mr-auto">
+        b-log
       </Link>
       <Link className="hidden sm:inline" to="/#about">
         about
