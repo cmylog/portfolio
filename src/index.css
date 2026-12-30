@@ -113,16 +113,24 @@ nav button {
 .banner {
   height: 230px;
   position: relative;
-  background: white;
+  overflow: hidden;
   border-bottom: 1px dashed var(--rule);
 }
 .banner img {
+  position: relative;
   width: 100%;
   height: 100%;
   object-fit: contain;
   object-position: max(50%, 126px) center;
 }
-.banner:before {
+.banner::before {
+  content: '';
+  position: absolute;
+  inset: -28px;
+  background: url('/l-death-note.jpg') center / cover;
+  filter: blur(22px);
+}
+.banner::after {
   content: '';
   position: absolute;
   inset: 0;
