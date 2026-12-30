@@ -16,9 +16,9 @@ function AddisTime() {
 }
 
 const rounds = [
-  ['abol', 'The first cup is strong. What’s keeping you up lately?'],
-  ['tona', 'The second cup takes its time. Tell me the long version.'],
-  ['bereka', 'The last cup is a blessing. May your way home be easy.'],
+  ['abol', 'You scrolled all the way down here for a cup of imaginary coffee.'],
+  ['tona', 'You felt absolutely nothing and still came back for seconds.'],
+  ['bereka', 'Three cups. Be honest, is this the first thing you’ve finished today?'],
 ] as const
 
 function CoffeeBreak() {
