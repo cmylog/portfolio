@@ -89,7 +89,7 @@ function Profile() {
   return (
     <>
       <div className="banner">
-        <img src="/l-death-note.jpg" alt="L from Death Note" />
+        <img src="/l-banner.webp" alt="L from Death Note" />
       </div>
       <div className="profile">
         <div className="identity flex items-end">

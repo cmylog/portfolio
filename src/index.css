@@ -120,15 +120,8 @@ nav button {
   position: relative;
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  object-position: max(50%, 126px) center;
-}
-.banner::before {
-  content: '';
-  position: absolute;
-  inset: -28px;
-  background: url('/l-death-note.jpg') center / cover;
-  filter: blur(22px);
+  object-fit: cover;
+  object-position: right center;
 }
 .banner::after {
   content: '';
@@ -463,7 +456,7 @@ footer p {
     padding-left: 12px;
   }
   .banner {
-    height: 140px;
+    height: clamp(140px, 32vw, 205px);
   }
   .identity {
     gap: 14px;
