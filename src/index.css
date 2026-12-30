@@ -160,8 +160,7 @@ nav button {
 .stickers span {
   white-space: nowrap;
 }
-.stickers span,
-.desk div button {
+.stickers span {
   border: 1px solid var(--rule);
   border-radius: 9px;
   padding: 3px 6px;
@@ -171,8 +170,7 @@ nav button {
   color: #437187;
   background: var(--surface);
 }
-.stickers span:nth-child(even),
-.desk div button:nth-child(even) {
+.stickers span:nth-child(even) {
   rotate: 9deg;
   color: #6b8848;
 }
@@ -289,7 +287,7 @@ li::marker {
   margin-top: 20px;
 }
 .calendar,
-.desk {
+.buna {
   border: 1px dashed var(--rule);
   padding: 12px;
   border-radius: 9px;
@@ -436,24 +434,44 @@ footer small {
 .duel button[aria-pressed=true] span::before {
   content: '✓ ';
 }
-.desk div button {
-  background: #f7edd8;
-  color: #222;
-  padding: 8px 12px;
-  font:
-    14px 'Inter Variable',
-    sans-serif;
-  touch-action: none;
-  user-select: none;
-  cursor: grab;
+.buna {
+  background: var(--paper);
+  padding: clamp(14px, 3vw, 24px);
 }
-.desk div button:nth-child(even) {
-  background: #e7ecf0;
-  color: #222;
+.buna > small {
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed var(--rule);
 }
-.desk div button:active {
-  z-index: 1;
-  cursor: grabbing;
+.sini {
+  width: 26%;
+  flex: none;
+}
+.buna h2 {
+  margin-bottom: 0;
+}
+.buna p {
+  margin: 8px 0 14px;
+  font: 19px/1.25 var(--hand);
+}
+.buna button {
+  background: var(--ink);
+  color: var(--surface);
+  font: 12px var(--mono);
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+.buna button:hover {
+  background: var(--red);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .steam {
+    animation: rise 2.4s ease-in-out infinite alternate;
+  }
+}
+@keyframes rise {
+  from { transform: translateY(6px); opacity: .35; }
+  to { transform: translateY(-2px); opacity: .85; }
 }
 .page {
   padding-block: 48px 64px;

@@ -10,7 +10,7 @@ import {
 import { Clock3, Crosshair, Moon, Sun, Volume2, VolumeX } from 'lucide-react'
 import { achievements, calendar, prs, skills, writing } from './content'
 import { Books, Cards, Projects, Rows, Writing } from './Pages'
-import Desk from './Desk'
+import Footer from './Footer'
 
 type ThemeProps = { dark: boolean; setDark: (dark: boolean) => void }
 
@@ -349,7 +349,7 @@ export default function App() {
             />
           </Routes>
         </main>
-        <Desk dark={dark} setDark={setDark} />
+        <Footer dark={dark} setDark={setDark} />
       </div>
     </BrowserRouter>
   )
