@@ -247,22 +247,18 @@ function Home() {
         <h2>about</h2>
         <ul className="list-disc pl-5 space-y-3">
           <li>
-            I’m Belema, a <strong>backend engineer</strong> based in Addis Ababa.
-            I build APIs and background workers with{' '}
-            <strong>TypeScript, Go, and PostgreSQL</strong>.
+            I’m a <strong>backend engineer</strong> based in Addis Ababa. I work
+            on what happens behind the scenes when people use an app.
           </li>
           <li>
-            I like figuring out what happens when things go wrong. If a worker
-            crashes halfway through a job, how do we pick up where it left off
-            without doing the same work twice?
+            I care about the little things people count on, like finding their
+            draft right where they left it or knowing they won’t be charged
+            twice if they tap “pay” again.
           </li>
           <li>
-            I write about questions like that in{' '}
-            <Link to="/writing">
-              <strong>Backend First Principles</strong>
-            </Link>
-            . My latest notes cover how to shut down a Go server without dropping
-            requests.
+            I also <Link to="/writing"><strong>write about what I learn</strong></Link>.
+            Trying to explain something in plain language usually shows me
+            what I still need to figure out.
           </li>
         </ul>
       </section>
