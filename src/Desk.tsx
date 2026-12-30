@@ -68,7 +68,7 @@ export default function Desk() {
           key={reset}
           className="relative flex flex-wrap justify-around items-center gap-5 py-7"
         >
-          {['⌨', 'React', 'JS', 'Deep Work', '☕︎', '⌘'].map((label) => (
+          {['⌨', 'TypeScript', 'Go', 'Deep Work', '☕︎', 'PostgreSQL'].map((label) => (
             <Sticker key={label} label={label} />
           ))}
         </div>

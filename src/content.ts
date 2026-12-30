@@ -123,24 +123,20 @@ export const otherProjects = [
 ] as const
 
 export const skills = [
-  '⚛ React',
-  '▲ Next.js',
-  '▪ TypeScript',
-  '≈ Tailwind CSS',
-  'shadcn/ui',
-  '⬡ Node.js',
-  'Express.js',
-  'NestJS',
-  'REST APIs',
-  'Prisma',
+  'TypeScript',
+  'Go',
   'PostgreSQL',
-  'React Native',
-  'Expo',
+  'Node.js',
+  'NestJS',
+  'Express.js',
+  'Prisma',
+  'REST APIs',
   'Git',
-  'GitHub',
-  'VS Code',
   'Postman',
-  'Figma',
+  'React',
+  'Next.js',
+  'React Native',
+  'Tailwind CSS',
 ] as const
 
 export const calendar = {

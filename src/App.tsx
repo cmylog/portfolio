@@ -101,7 +101,7 @@ function Profile() {
             <small>backend engineer</small>
           </div>
           <div aria-hidden className="stickers hidden sm:flex gap-1 ml-auto">
-            {['⚛', '◈', 'TS', '›_', '▲'].map((x) => (
+            {['TS', 'Go', 'PostgreSQL'].map((x) => (
               <span key={x}>{x}</span>
             ))}
           </div>
@@ -247,15 +247,12 @@ function Home() {
         <h2>about</h2>
         <ul className="list-disc pl-5 space-y-3">
           <li>
-            I’m a <strong>backend engineer</strong> building backend APIs and
-            working across web and mobile applications.
+            I’m a <strong>backend engineer</strong> building APIs for web and
+            mobile apps.
           </li>
           <li>
-            I work with{' '}
-            <strong>
-              React, Next.js, Node.js, NestJS, PostgreSQL, and React Native
-            </strong>
-            . I care about making products easy to use and maintain.
+            I write services in <strong>TypeScript and Go</strong> and use{' '}
+            <strong>PostgreSQL</strong> for data storage.
           </li>
           <li>
             I’m documenting what I learn in{' '}
