@@ -375,8 +375,66 @@ footer small {
   font-size: 15px;
   padding: 8px 11px;
 }
-footer p {
-  font: 20px/1.5 var(--hand);
+.face-off {
+  margin: 32px calc(-1 * var(--pad)) 0;
+}
+.face-off legend {
+  margin: 0 auto 14px;
+  font: 24px/1.3 var(--hand);
+}
+.duel {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-block: 1px solid var(--rule);
+}
+.duel img {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  width: 100%;
+}
+.duel svg {
+  position: absolute;
+  width: 7%;
+  left: 50%;
+  top: 47%;
+  translate: -50% -50%;
+  filter: drop-shadow(0 2px 2px #0006);
+  pointer-events: none;
+  z-index: 1;
+}
+.duel button {
+  grid-row: 1;
+  grid-column: 1;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  padding: 5%;
+  color: #171614;
+}
+.duel button:last-child {
+  grid-column: 2;
+  color: #fbfaf7;
+}
+.duel button:focus-visible {
+  outline: 3px solid #ce3333;
+  outline-offset: -4px;
+}
+.duel span {
+  background: #fbfaf7;
+  border: 1px solid;
+  padding: 4px 9px;
+  font: clamp(10px, 2vw, 13px)/1.4 var(--mono);
+}
+.duel button:last-child span {
+  background: #171614;
+}
+.duel button:is(:hover, [aria-pressed=true]) span {
+  box-shadow: 3px 3px #bd2428;
+  rotate: -3deg;
+}
+.duel button[aria-pressed=true] span::before {
+  content: '✓ ';
 }
 .desk div button {
   background: #f7edd8;

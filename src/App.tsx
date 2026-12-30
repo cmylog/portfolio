@@ -12,11 +12,10 @@ import { achievements, calendar, prs, skills, writing } from './content'
 import { Books, Cards, Projects, Rows, Writing } from './Pages'
 import Desk from './Desk'
 
-function Header() {
+type ThemeProps = { dark: boolean; setDark: (dark: boolean) => void }
+
+function Header({ dark, setDark }: ThemeProps) {
   const { pathname, hash } = useLocation()
-  const [dark, setDark] = useState(
-    () => localStorage.getItem('theme') === 'dark',
-  )
   const [sound, setSound] = useState(false)
   useEffect(() => {
     document.title =
@@ -25,10 +24,6 @@ function Header() {
     if (section) section.scrollIntoView()
     else window.scrollTo(0, 0)
   }, [pathname, hash])
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark)
-    localStorage.setItem('theme', dark ? 'dark' : 'light')
-  }, [dark])
   useEffect(() => {
     if (!sound || !window.AudioContext) return
     const audio = new AudioContext()
@@ -325,10 +320,18 @@ function Home() {
 }
 
 export default function App() {
+  const [dark, setDark] = useState(
+    () => localStorage.getItem('theme') === 'dark',
+  )
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', dark)
+    localStorage.setItem('theme', dark ? 'dark' : 'light')
+  }, [dark])
+
   return (
     <BrowserRouter>
       <div id="top" className="frame mx-auto min-h-screen">
-        <Header />
+        <Header dark={dark} setDark={setDark} />
         <main>
           <Routes>
             <Route path="/" element={<Home />} />
@@ -346,7 +349,7 @@ export default function App() {
             />
           </Routes>
         </main>
-        <Desk />
+        <Desk dark={dark} setDark={setDark} />
       </div>
     </BrowserRouter>
   )

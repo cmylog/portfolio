@@ -50,13 +50,42 @@ function Sticker({ label }: { label: string }) {
     </button>
   )
 }
-export default function Desk() {
+type ThemeProps = { dark: boolean; setDark: (dark: boolean) => void }
+
+function FaceOff({ dark, setDark }: ThemeProps) {
+  return (
+    <fieldset className="face-off">
+      <legend>whose side are you on?</legend>
+      <div className="duel">
+        <img
+          src="/face-off.webp"
+          alt="L and Kira facing each other"
+          width="1492"
+          height="605"
+          loading="lazy"
+        />
+        <svg aria-hidden="true" viewBox="0 0 48 52">
+          <path fill="#805c3e" d="M23 17Q24 9 18 3L22 1Q27 8 25 17Z" />
+          <path fill="#899351" d="M25 12Q26 1 40 3Q38 12 25 12" />
+          <path fill="#b31d25" d="M24 16C-2 4-3 34 12 48Q16 52 24 49Q32 52 36 48C51 32 49 4 24 16" />
+          <path fill="#ed4941" d="M23 17Q15 29 21 48C8 49-3 5 23 17" />
+          <path fill="#fff2cd" d="M9 29Q8 19 16 19Q11 22 9 29" />
+        </svg>
+        <button aria-pressed={!dark} onClick={() => setDark(false)}>
+          <span>L · light mode</span>
+        </button>
+        <button aria-pressed={dark} onClick={() => setDark(true)}>
+          <span>Kira · dark mode</span>
+        </button>
+      </div>
+    </fieldset>
+  )
+}
+
+export default function Desk({ dark, setDark }: ThemeProps) {
   const [reset, setReset] = useState(0)
   return (
     <footer>
-      <p className="text-center">
-        you made it to the bottom. go build something :)
-      </p>
       <div className="desk">
         <small className="flex flex-wrap justify-between gap-2">
           stuff on my desk, roughly
@@ -73,6 +102,7 @@ export default function Desk() {
           ))}
         </div>
       </div>
+      <FaceOff dark={dark} setDark={setDark} />
       <small className="flex justify-between gap-3 mt-5">
         <span>© 2026 b-log · ethiopia · eat</span>
         <a href="#top">back to top ↑</a>
