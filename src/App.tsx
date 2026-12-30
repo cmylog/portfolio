@@ -20,7 +20,7 @@ function Header() {
   const [sound, setSound] = useState(false)
   useEffect(() => {
     document.title =
-      pathname === '/' ? 'seeMylog' : `${pathname.slice(1)} — seeMylog`
+      pathname === '/' ? 'b-log' : `${pathname.slice(1)} — b-log`
     const section = document.getElementById(hash.slice(1))
     if (section) section.scrollIntoView()
     else window.scrollTo(0, 0)
@@ -90,7 +90,6 @@ function Profile() {
     <>
       <div className="banner">
         <img src="/l-death-note.jpg" alt="L from Death Note" />
-        <span>welcome to my corner of the web.</span>
       </div>
       <div className="profile">
         <div className="identity flex items-end">
@@ -98,7 +97,7 @@ function Profile() {
             <img src="/thorfinn.jpg" alt="Thorfinn from Vinland Saga" />
           </div>
           <div>
-            <h1>seeMylog</h1>
+            <h1>b-log</h1>
             <small>backend engineer</small>
           </div>
           <div aria-hidden className="stickers hidden sm:flex gap-1 ml-auto">
@@ -220,14 +219,14 @@ function Contact() {
       >
         <textarea
           aria-label="Your postcard"
-          placeholder="a note for seeMylog…"
+          placeholder="a note for b-log…"
           required
           maxLength={700}
           value={note}
           onChange={(e) => setNote(e.target.value)}
         />
         <div>
-          <span className="stamp">{stamp}</span>to: seeMylog
+          <span className="stamp">{stamp}</span>to: b-log
           <br />
           addis ababa, ethiopia
           <br />

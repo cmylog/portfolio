@@ -127,26 +127,6 @@ nav button {
   inset: 0;
   background: linear-gradient(transparent 70%, #0004);
 }
-.banner span {
-  position: absolute;
-  left: 17%;
-  top: 52%;
-  font: 18px/1.4 var(--hand);
-  background: #fffcf6;
-  color: #24211e;
-  border: 1.5px solid;
-  border-radius: 16px 16px 16px 4px;
-  padding: 7px 13px;
-  box-shadow: 3px 3px #211d19;
-}
-.banner span:after {
-  content: '';
-  position: absolute;
-  left: 12px;
-  top: 100%;
-  border: 8px solid;
-  border-color: #fffcf6 transparent transparent #fffcf6;
-}
 .profile {
   padding-bottom: 30px;
 }
@@ -466,11 +446,6 @@ footer p {
   }
   .banner {
     height: 140px;
-  }
-  .banner span {
-    top: 12%;
-    left: 16%;
-    font-size: 17px;
   }
   .identity {
     gap: 14px;

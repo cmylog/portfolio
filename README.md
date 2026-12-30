@@ -1,4 +1,4 @@
-# seeMylog
+# b-log
 
 Personal portfolio built with React, strict TypeScript, Vite, and Tailwind CSS.
 

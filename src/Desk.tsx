@@ -74,7 +74,7 @@ export default function Desk() {
         </div>
       </div>
       <small className="flex justify-between gap-3 mt-5">
-        <span>© 2026 seeMylog · ethiopia · eat</span>
+        <span>© 2026 b-log · ethiopia · eat</span>
         <a href="#top">back to top ↑</a>
       </small>
     </footer>
